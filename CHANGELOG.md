@@ -9,6 +9,11 @@
 - Pages can no longer stay empty when you switch between them very fast.
 - Small windows without a logo do not show the same icon twice in the header.
 
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `locales/*.json`
+- `web/*`
+
 ## [0.1.0] - 2026-12-19
 
 ### Added
@@ -21,3 +26,15 @@
 - New client exports: OpenMenu, IsUsingPed, GetActivePed, UsePed, RevertPed, IsOpen, Close.
 - New events: `bxnde-pedmenu:server:pedGiven`, `bxnde-pedmenu:server:pedRevoked`, `bxnde-pedmenu:server:pedChanged`, `bxnde-pedmenu:server:settingsSaved`, `bxnde-pedmenu:client:pedChanged`.
 - New tables: `bxnde_pedmenu_settings`, `bxnde_pedmenu_peds`, `bxnde_pedmenu_catalog`, `bxnde_pedmenu_active`, `bxnde_pedmenu_log` (created automatically).
+
+### Files
+- `.github/workflows/release.yml` (new)
+- `CHANGELOG.md` (new)
+- `README.md` (new)
+- `client/*` (new)
+- `fxmanifest.lua` (new)
+- `locales/*.json` (new)
+- `server/*` (new)
+- `shared/*` (new)
+- `types/pedmenu.lua` (new)
+- `web/*`
